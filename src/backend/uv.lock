@@ -300,6 +300,7 @@ dependencies = [
     { name = "fastapi" },
     { name = "httpx" },
     { name = "pytest-asyncio" },
+    { name = "ruff" },
     { name = "uvicorn" },
 ]
 
@@ -315,6 +316,7 @@ requires-dist = [
     { name = "fastapi", specifier = ">=0.163.0" },
     { name = "httpx", specifier = ">=0.28.1" },
     { name = "pytest-asyncio", specifier = ">=1.5.0" },
+    { name = "ruff", specifier = ">=0.17.6" },
     { name = "uvicorn", specifier = ">=0.54.0" },
 ]
 
