@@ -45,3 +45,6 @@ jobs:
         run: |
           uv run ruff check --output-format=github --target-version=py315 src tests
           uv run ruff format --diff --check --target-version=py315 src tests
+
+      - name: Test with pytest
+        run: uv run pytest
