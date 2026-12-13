@@ -24,6 +24,12 @@ study-tracker-api = "backend.main:main"
 [tool.hatch.build.targets.wheel]
 packages = ["src/backend"]
 
+[tool.pytest.ini_options]
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+pythonpath = ["src"]
+asyncio_mode = "auto"
+
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
@@ -42,8 +48,3 @@ src = ["src"]
 [tool.pyright]
 venvPath = "."
 venv = ".venv"
-
-[tool.pytest.ini_options]
-testpaths = ["tests"]
-asyncio_default_fixture_loop_scope = "function"
-asyncio_mode = "auto"
